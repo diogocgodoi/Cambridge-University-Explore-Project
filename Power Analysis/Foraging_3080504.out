@@ -1,0 +1,4057 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package ‘runjags’ was built under R version 4.5.2 
+
+Attaching package: ‘MASS’
+
+The following object is masked from ‘package:dplyr’:
+
+    select
+
+
+Attaching package: ‘LaplacesDemon’
+
+The following object is masked from ‘package:runjags’:
+
+    prec2sd
+
+[1] "Starting simulation 10"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:08 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 11
+   Unobserved stochastic nodes: 18
+   Total graph size: 373
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 20"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:10 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 19
+   Unobserved stochastic nodes: 18
+   Total graph size: 597
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 30"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 30
+   Unobserved stochastic nodes: 18
+   Total graph size: 905
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 40"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:14 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 39
+   Unobserved stochastic nodes: 18
+   Total graph size: 1157
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 50"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:16 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 50
+   Unobserved stochastic nodes: 18
+   Total graph size: 1465
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 60"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:19 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 60
+   Unobserved stochastic nodes: 18
+   Total graph size: 1745
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 70"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:24 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 70
+   Unobserved stochastic nodes: 18
+   Total graph size: 2025
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 80"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:28 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 81
+   Unobserved stochastic nodes: 18
+   Total graph size: 2333
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 90"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:33 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 90
+   Unobserved stochastic nodes: 18
+   Total graph size: 2585
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 100"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:39 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 100
+   Unobserved stochastic nodes: 18
+   Total graph size: 2865
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 110"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:45 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 111
+   Unobserved stochastic nodes: 18
+   Total graph size: 3173
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 120"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:09:53 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 120
+   Unobserved stochastic nodes: 18
+   Total graph size: 3425
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 130"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:01 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 131
+   Unobserved stochastic nodes: 18
+   Total graph size: 3733
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 140"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:10 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 139
+   Unobserved stochastic nodes: 18
+   Total graph size: 3957
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 150"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:19 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 150
+   Unobserved stochastic nodes: 18
+   Total graph size: 4265
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 160"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:28 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 159
+   Unobserved stochastic nodes: 18
+   Total graph size: 4517
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 170"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:39 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 170
+   Unobserved stochastic nodes: 18
+   Total graph size: 4825
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 180"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:10:50 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 180
+   Unobserved stochastic nodes: 18
+   Total graph size: 5105
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 190"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:11:02 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 189
+   Unobserved stochastic nodes: 18
+   Total graph size: 5357
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 200"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:11:18 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 200
+   Unobserved stochastic nodes: 18
+   Total graph size: 5665
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 210"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:11:32 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 210
+   Unobserved stochastic nodes: 18
+   Total graph size: 5945
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 220"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:11:45 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 220
+   Unobserved stochastic nodes: 18
+   Total graph size: 6225
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 230"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:11:58 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 231
+   Unobserved stochastic nodes: 18
+   Total graph size: 6533
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 240"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:12:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 18
+   Total graph size: 6785
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 250"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:12:34 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 251
+   Unobserved stochastic nodes: 18
+   Total graph size: 7093
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 260"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:12:51 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 259
+   Unobserved stochastic nodes: 18
+   Total graph size: 7317
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 270"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:13:07 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 270
+   Unobserved stochastic nodes: 18
+   Total graph size: 7625
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 280"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:13:25 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 281
+   Unobserved stochastic nodes: 18
+   Total graph size: 7933
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 290"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:13:52 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 289
+   Unobserved stochastic nodes: 18
+   Total graph size: 8157
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 300"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:14:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 300
+   Unobserved stochastic nodes: 18
+   Total graph size: 8465
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 310"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:14:31 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 309
+   Unobserved stochastic nodes: 18
+   Total graph size: 8717
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 320"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:14:51 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 320
+   Unobserved stochastic nodes: 18
+   Total graph size: 9025
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 330"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:15:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 330
+   Unobserved stochastic nodes: 18
+   Total graph size: 9305
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 340"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:15:36 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 340
+   Unobserved stochastic nodes: 18
+   Total graph size: 9585
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 350"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:15:59 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 351
+   Unobserved stochastic nodes: 18
+   Total graph size: 9893
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 360"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:16:22 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 360
+   Unobserved stochastic nodes: 18
+   Total graph size: 10145
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 370"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:16:46 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 370
+   Unobserved stochastic nodes: 18
+   Total graph size: 10425
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 380"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:17:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 381
+   Unobserved stochastic nodes: 18
+   Total graph size: 10733
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 390"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:17:36 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 390
+   Unobserved stochastic nodes: 18
+   Total graph size: 10985
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 400"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:18:00 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 401
+   Unobserved stochastic nodes: 18
+   Total graph size: 11293
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 410"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:18:28 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 409
+   Unobserved stochastic nodes: 18
+   Total graph size: 11517
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 420"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:18:59 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 420
+   Unobserved stochastic nodes: 18
+   Total graph size: 11825
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 430"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:19:28 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 429
+   Unobserved stochastic nodes: 18
+   Total graph size: 12077
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 440"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:19:56 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 440
+   Unobserved stochastic nodes: 18
+   Total graph size: 12385
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 450"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:20:25 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 450
+   Unobserved stochastic nodes: 18
+   Total graph size: 12665
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 460"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:20:56 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 459
+   Unobserved stochastic nodes: 18
+   Total graph size: 12917
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 470"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:21:26 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 470
+   Unobserved stochastic nodes: 18
+   Total graph size: 13225
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 480"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:21:57 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 480
+   Unobserved stochastic nodes: 18
+   Total graph size: 13505
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 490"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:22:30 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 490
+   Unobserved stochastic nodes: 18
+   Total graph size: 13785
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 500"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:23:03 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 501
+   Unobserved stochastic nodes: 18
+   Total graph size: 14093
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 510"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:23:36 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 510
+   Unobserved stochastic nodes: 18
+   Total graph size: 14345
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 520"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:24:09 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 521
+   Unobserved stochastic nodes: 18
+   Total graph size: 14653
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 530"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:24:47 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 529
+   Unobserved stochastic nodes: 18
+   Total graph size: 14877
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 540"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:25:23 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 540
+   Unobserved stochastic nodes: 18
+   Total graph size: 15185
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 550"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:26:00 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 551
+   Unobserved stochastic nodes: 18
+   Total graph size: 15493
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 560"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:26:36 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 559
+   Unobserved stochastic nodes: 18
+   Total graph size: 15717
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 570"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:27:13 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 570
+   Unobserved stochastic nodes: 18
+   Total graph size: 16025
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 580"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:27:51 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 579
+   Unobserved stochastic nodes: 18
+   Total graph size: 16277
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 590"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:28:29 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 590
+   Unobserved stochastic nodes: 18
+   Total graph size: 16585
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 600"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:29:06 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 600
+   Unobserved stochastic nodes: 18
+   Total graph size: 16865
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 610"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:29:48 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 610
+   Unobserved stochastic nodes: 18
+   Total graph size: 17145
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 620"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:30:30 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 621
+   Unobserved stochastic nodes: 18
+   Total graph size: 17453
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 630"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:31:09 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 630
+   Unobserved stochastic nodes: 18
+   Total graph size: 17705
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 640"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:31:48 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 640
+   Unobserved stochastic nodes: 18
+   Total graph size: 17985
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 650"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:32:32 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 651
+   Unobserved stochastic nodes: 18
+   Total graph size: 18293
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 660"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:33:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 660
+   Unobserved stochastic nodes: 18
+   Total graph size: 18545
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 670"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:33:56 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 671
+   Unobserved stochastic nodes: 18
+   Total graph size: 18853
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 680"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:34:41 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 679
+   Unobserved stochastic nodes: 18
+   Total graph size: 19077
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 690"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:35:26 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 690
+   Unobserved stochastic nodes: 18
+   Total graph size: 19385
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 700"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:36:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 699
+   Unobserved stochastic nodes: 18
+   Total graph size: 19637
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 710"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:36:58 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 710
+   Unobserved stochastic nodes: 18
+   Total graph size: 19945
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 720"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:37:44 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 720
+   Unobserved stochastic nodes: 18
+   Total graph size: 20225
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 730"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:38:32 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 729
+   Unobserved stochastic nodes: 18
+   Total graph size: 20477
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 740"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:39:21 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 740
+   Unobserved stochastic nodes: 18
+   Total graph size: 20785
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 750"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:40:15 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 750
+   Unobserved stochastic nodes: 18
+   Total graph size: 21065
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 760"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:41:03 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 760
+   Unobserved stochastic nodes: 18
+   Total graph size: 21345
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 770"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:41:57 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 771
+   Unobserved stochastic nodes: 18
+   Total graph size: 21653
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 780"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:42:46 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 780
+   Unobserved stochastic nodes: 18
+   Total graph size: 21905
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 790"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:43:37 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 791
+   Unobserved stochastic nodes: 18
+   Total graph size: 22213
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 800"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:44:33 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 799
+   Unobserved stochastic nodes: 18
+   Total graph size: 22437
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 810"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:45:29 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 810
+   Unobserved stochastic nodes: 18
+   Total graph size: 22745
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 820"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:46:25 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 821
+   Unobserved stochastic nodes: 18
+   Total graph size: 23053
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 830"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:47:24 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 829
+   Unobserved stochastic nodes: 18
+   Total graph size: 23277
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 840"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:48:23 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 840
+   Unobserved stochastic nodes: 18
+   Total graph size: 23585
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 850"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:49:23 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 849
+   Unobserved stochastic nodes: 18
+   Total graph size: 23837
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 860"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:50:23 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 860
+   Unobserved stochastic nodes: 18
+   Total graph size: 24145
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 870"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:51:24 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 870
+   Unobserved stochastic nodes: 18
+   Total graph size: 24412
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 880"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:52:27 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 880
+   Unobserved stochastic nodes: 18
+   Total graph size: 24705
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 890"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:53:29 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 891
+   Unobserved stochastic nodes: 18
+   Total graph size: 25013
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 900"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:54:35 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 900
+   Unobserved stochastic nodes: 18
+   Total graph size: 25252
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 910"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:55:38 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 910
+   Unobserved stochastic nodes: 18
+   Total graph size: 25519
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 920"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:56:44 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 921
+   Unobserved stochastic nodes: 18
+   Total graph size: 25853
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 4 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:56:44 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 921
+   Unobserved stochastic nodes: 18
+   Total graph size: 25853
+. Reading parameter file inits4.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 930"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:57:50 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 930
+   Unobserved stochastic nodes: 18
+   Total graph size: 26105
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 940"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 17:58:59 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 941
+   Unobserved stochastic nodes: 18
+   Total graph size: 26413
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 950"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:00:09 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 949
+   Unobserved stochastic nodes: 18
+   Total graph size: 26637
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 960"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:01:18 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 960
+   Unobserved stochastic nodes: 18
+   Total graph size: 26945
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 970"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:02:26 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 969
+   Unobserved stochastic nodes: 18
+   Total graph size: 27197
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 980"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:03:35 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 980
+   Unobserved stochastic nodes: 18
+   Total graph size: 27505
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 990"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:04:45 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 990
+   Unobserved stochastic nodes: 18
+   Total graph size: 27785
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+[1] "Starting simulation 1000"
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Fri Jan 30 18:05:52 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling data graph
+   Resolving undeclared variables
+   Allocating nodes
+   Initializing
+   Reading data back into data table
+Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 999
+   Unobserved stochastic nodes: 18
+   Total graph size: 28037
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 1000
+-------------------------------------------------| 1000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . . Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Finished running the simulation
+There were 50 or more warnings (use warnings() to see the first 50)

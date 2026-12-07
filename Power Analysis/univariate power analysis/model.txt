@@ -1,0 +1,51 @@
+
+  
+  data {
+      ym  <- mean(y)
+      ysd <- sd(y)
+      for ( i in 1:Ntotal ) {
+        zy[i] <- ( y[i] - ym ) / ysd
+      }
+      
+      for ( j in 1:Nvar ) {
+        xm[j]  <- mean(x[,j])
+        xsd[j] <- sd(x[,j])
+        for ( i in 1:Ntotal ) {
+          zx[i,j] <- ( x[i,j] - xm[j] ) / xsd[j]
+        }
+      }
+    }
+  
+  model {
+
+  for ( i in 1:Ntotal ) {
+  
+        zy[i] ~ dt( mu[i], tau, nu )
+          
+        mu[i] <- zbeta0 + sum(zbeta[1:Nvar]*zx[i,1:Nvar])
+        
+    }
+
+    # model parameters
+
+    # priors on coefficients
+    
+      zbeta0 ~ dnorm(0 , .25 )
+      
+      for ( k in 1:Nvar ) {
+      
+      phi[k] ~ dnorm(0,.25)
+      zbeta[k] <- delta[k]*phi[k]
+      #delta[k] ~ dbern(.5)
+      delta[k] <- 1
+    
+      } 
+    
+    tau ~ dgamma(.001,.001)
+    nu ~ dunif(0,30)
+    
+    beta[1:Nvar] <- ( zbeta[1:Nvar] / xsd[1:Nvar] ) *ysd
+    beta0 <- zbeta0*ysd + ym - sum( zbeta[1:Nvar] * xm[1:Nvar] / xsd[1:Nvar] ) * ysd
+    
+  }
+

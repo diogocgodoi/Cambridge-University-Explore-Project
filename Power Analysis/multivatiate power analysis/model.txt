@@ -1,0 +1,48 @@
+
+  
+  data {
+      
+      
+    for ( j in 1:Nvar ) {
+      xm[j]  <- mean(x[,j])
+      xsd[j] <-   sd(x[,j])
+      for ( i in 1:Ntotal ) {
+        zx[i,j] <- ( x[i,j] - xm[j] ) / xsd[j]
+      }
+    }
+  }
+  
+  model {
+
+  for ( i in 1:Ntotal ) {
+  
+        y[i] ~ dcat( mu[1:Nc,i] )
+          
+        mu[1:Nc,i] <- explambda[1:Nc,i] / sum(explambda[1:Nc,i])
+        
+        for ( k in 1:Nc ) {
+          explambda[k,i] <- exp(zbeta0[k] + sum(zbeta[k,1:Nvar]*zx[i,1:Nvar]) )
+        }
+    }
+
+    # model parameters
+    
+    zbeta0[1] <- 0
+    for ( j in 1:Nvar ) {
+      zbeta[1,j] <- 0 }
+    
+    for ( k in 2:Nc ) {
+      zbeta0[k] ~ dnorm(0, 20^(-1/2))
+      for ( j in 1:Nvar ) {
+        zbeta[k,j] ~ dnorm(0, 20^(-1/2))
+      }
+    }
+    
+    for ( k in 1:Nc ) {
+      beta[k,1:Nvar] <- zbeta[k,1:Nvar] / xsd[1:Nvar] 
+      beta0[k] <- zbeta0[k] - sum( zbeta[k,1:Nvar] * xm[1:Nvar] / xsd[1:Nvar] )
+    }
+   
+  }
+
+
