@@ -12,7 +12,7 @@ library(LaplacesDemon)
   #runjags.options(jagspath = "C:/Users/dg04/Documents/JAGS/x64/bin")
   runjags.options(jagspath = "/home/dg04/local/jags/bin/jags")
   
-  summary_iterations <- data.frame()  # always use a proper empty data.frame, not NULL
+  summary_iterations <- data.frame()  
 
 analysis_rep <- function(Niterations) {
   
@@ -185,7 +185,7 @@ summary_iterations <- rbind(summary_iterations, summary_df)
 
   
   }
-    return(summary_iterations)  # ✅ must return at the end
+    return(summary_iterations)  
   
 }
 

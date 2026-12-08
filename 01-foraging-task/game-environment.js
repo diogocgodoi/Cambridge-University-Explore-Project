@@ -1,13 +1,12 @@
 if (!window.gameInitialized) {
   window.gameInitialized = true;
 
-  jatos.onLoad(() => {
-    // Jatos initialisation
-    jatos.addAbortButton();
+  document.addEventListener("DOMContentLoaded", () => {
+    study.addQuitButton();
 
     // Variables
 
-    const prolificID = jatos.urlQueryParameters.PROLIFIC_PID || "unknown";
+    const prolificID = study.participantID;
 
     const conditionOrders = {
       // Set Condition Orders
@@ -505,19 +504,19 @@ if (!window.gameInitialized) {
           );
           let objectSide = objectPositions.map(leftOrRight);
 
-          summedDistances =
+          const summedDistances =
             objectDistances.reduce(
               (accumulator, currentValue) => accumulator + currentValue,
               0
             ) / objectDistances.length;
 
-          centralTendency =
+          const centralTendency =
             objectSide.reduce(
               (accumulator, currentValue) => accumulator + currentValue,
               0
             ) / objectSide.length;
 
-          meanObjectDistance =
+          const meanObjectDistance =
             objectProximities.reduce(
               (accumulator, currentValue) => accumulator + currentValue,
               0
@@ -972,13 +971,11 @@ if (!window.gameInitialized) {
         const csvString = convertToCSV(csv);
         const fileName = `${prolificID}_block_${conditionNumber}.csv`;
 
-        const blob = new Blob([csvString], { type: "text/csv" });
-        jatos.uploadResultFile(blob, fileName);
+        study.saveCSV(fileName, csvString);
 
         const summaryCsvString = convertToCSV(summaryCsv);
         const summaryFileName = `${prolificID}_summary_data.csv`;
-        const summaryBlob = new Blob([summaryCsvString], { type: "text/csv" });
-        jatos.uploadResultFile(summaryBlob, summaryFileName);
+        study.saveCSV(summaryFileName, summaryCsvString);
 
         // Reset CSV for next condition
         for (let key in csv) {
@@ -993,15 +990,13 @@ if (!window.gameInitialized) {
       repetitionCount++;
 
       if (currentTrial >= 18) {
-        // Completed Trial: Fill with JATOS Commands
         console.log("✅ All conditions completed!");
         // Convert to Csv And Export
         const summaryCsvString = convertToCSV(summaryCsv);
         const summaryFileName = `${prolificID}_summary_data.csv`;
-        const summaryBlob = new Blob([summaryCsvString], { type: "text/csv" });
-        jatos.uploadResultFile(summaryBlob, summaryFileName);
+        study.saveCSV(summaryFileName, summaryCsvString);
 
-        jatos.startNextComponent();
+        study.goTo("questionnaires.html");
       } else {
         // Repeat the same condition again
         currentTrial++;
@@ -1050,16 +1045,7 @@ if (!window.gameInitialized) {
     //
     const randomisationCsvString = convertToCSV(randomisationValues);
     const randomisationFileName = `${prolificID}_randomisation.csv`;
-    const randomisationBlob = new Blob([randomisationCsvString], {
-      type: "text/csv",
-    });
-
-    try {
-      jatos.uploadResultFile(randomisationBlob, randomisationFileName);
-      console.log("✅ Uploaded Randomisation Files!");
-    } catch (err) {
-      console.error("❌ Failed to upload randomisation CSV:", err);
-    }
+    study.saveCSV(randomisationFileName, randomisationCsvString);
 
     //
     //

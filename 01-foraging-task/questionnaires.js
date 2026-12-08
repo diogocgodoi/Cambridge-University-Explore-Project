@@ -1,7 +1,7 @@
-jatos.onLoad(() => {
-  jatos.addAbortButton();
+document.addEventListener("DOMContentLoaded", () => {
+  const quitButton = study.addQuitButton();
 
-  const prolificID = jatos.urlQueryParameters.PROLIFIC_PID || "unknown";
+  const prolificID = study.participantID;
 
   // ------------------ Pages ------------------
   const pages = [
@@ -60,18 +60,6 @@ jatos.onLoad(() => {
     return responses;
   };
 
-  // ------------------ CSV ------------------
-  const convertToCSV = (obj) => {
-    const keys = Object.keys(obj);
-    const values = keys.map((k) => obj[k]);
-    return [keys.join(","), values.join(",")].join("\n");
-  };
-
-  const saveCSV = (filename, data) => {
-    const blob = new Blob([data], { type: "text/csv" });
-    return jatos.uploadResultFile(blob, filename);
-  };
-
   // ------------------ Page Navigation ------------------
   Object.keys(nextButtons).forEach((pageId) => {
     nextButtons[pageId].addEventListener("click", () => {
@@ -86,11 +74,16 @@ jatos.onLoad(() => {
         showPage(currentPage);
         window.scrollTo({ top: 0 });
       } else {
-        // ------------------ Compute Total Scores ------------------
-        // Save CSV
-        const csvString = convertToCSV(allResponses);
-        saveCSV(`${prolificID}_questionnaires.csv`, csvString);
-        jatos.endStudy();
+        const csv = [
+          study.csvRow(Object.keys(allResponses)),
+          study.csvRow(Object.values(allResponses)),
+        ].join("\n");
+        study.saveCSV(`${prolificID}_questionnaires.csv`, csv);
+        showPage(currentPage);
+        quitButton.remove();
+        study.showDownloads(document.getElementById("result-downloads"));
+        document.getElementById("study-complete").hidden = false;
+        window.scrollTo({ top: 0 });
       }
     });
   });

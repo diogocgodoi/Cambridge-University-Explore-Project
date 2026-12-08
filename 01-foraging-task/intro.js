@@ -1,5 +1,6 @@
-jatos.onLoad(() => {
-  const prolificID = jatos.urlQueryParameters.PROLIFIC_PID || "unknown";
+document.addEventListener("DOMContentLoaded", () => {
+  study.addQuitButton();
+  const prolificID = study.participantID;
 
   const buttonPIS = document.querySelector("#button-PIS");
   const pis = document.getElementById("PIS");
@@ -111,42 +112,17 @@ jatos.onLoad(() => {
         timestamp: new Date().toISOString(),
       };
 
-      console.log("Collected demographics:", demographics);
-
-      // ✅ Save to JATOS before proceeding
-
-      function convertToCSV(obj) {
-        const keys = Object.keys(obj);
-        const values = keys.map((key) => obj[key]); // get all values in order
-        let csvRows = [];
-
-        csvRows.push(keys.join(",")); // header
-        csvRows.push(values.join(",")); // one row of data
-
-        return csvRows.join("\n");
-      }
-
-      jatos;
-      const demographicsCsvString = convertToCSV(demographics);
-      const demographicsFileName = `${prolificID}_demographics_data.csv`;
-      const demographicsBlob = new Blob([demographicsCsvString], {
-        type: "text/csv",
-      });
-      jatos
-        .uploadResultFile(demographicsBlob, demographicsFileName)
-        .then(() => {
-          console.log("Demographics saved successfully!");
-          demographicInfo.style.display = "none";
-          instructionsPage.style.display = "block";
-          window.scrollTo(0, 0);
-        })
-        .catch((err) => {
-          console.error("Error submitting data:", err);
-        });
+      const csv = [
+        study.csvRow(Object.keys(demographics)),
+        study.csvRow(Object.values(demographics)),
+      ].join("\n");
+      study.saveCSV(`${prolificID}_demographics_data.csv`, csv, { reset: true });
+      demographicInfo.style.display = "none";
+      instructionsPage.style.display = "block";
+      window.scrollTo(0, 0);
     });
 
-  // When participant clicks "Start Task", move to next section/component
   startButton.addEventListener("click", () => {
-    jatos.startNextComponent();
+    study.goTo("game.html");
   });
 });

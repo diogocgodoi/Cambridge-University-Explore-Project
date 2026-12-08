@@ -13,6 +13,20 @@ body {
   overflow: hidden;
 }
 
+#game-viewport {
+  --game-scale: 1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  width: calc(100vw / var(--game-scale));
+  height: calc(100vh / var(--game-scale));
+  height: calc(100dvh / var(--game-scale));
+  padding: 8px;
+  transform: scale(var(--game-scale));
+  transform-origin: top left;
+}
+
 h1 {
   font-size: 2.5rem;
   margin-bottom: 2rem;
@@ -173,6 +187,11 @@ button {
   height: 100%;
   background-color: #ffffff;
   text-align: center;
+}
+
+#rating-screen h1 {
+  max-width: 70%;
+  margin: 150px auto;
 }
 
 .slider-container {

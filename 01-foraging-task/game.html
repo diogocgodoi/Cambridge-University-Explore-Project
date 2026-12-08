@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Online Foraging</title>
     <link rel = "stylesheet" href = "style.css">
-    <script src="jatos.js"></script>
+    <script src="study.js"></script>
 
-</script>
   </head>
-      <body>
+  <body>
+    <main id="game-viewport">
     <div class="modal" id = "modal1">
 <div class="slider-container" style = "margin-top: 20px">
   <p style = "font-size: 2rem">What is your <b>mood</b> at the moment?</p>
@@ -74,13 +74,10 @@
       </div>
       <div class="energy-label">Energy Points: </div>
       <div class="energy-bar"></div>
-    </div>
-    </div>
-    <script type = "module" src="game-environment.js"></script>
 
 <div id="rating-screen" class = "hidden" >
 
-  <h1 style = "margin: 15%">You have reached the end of the block. Now would be a good time to take a short break if you need one.</h1>
+  <h1>You have reached the end of the block. Now would be a good time to take a short break if you need one.</h1>
 
   <!-- Continue Button -->
   <button id="continue-button" style="margin-top: 20px; padding: 10px 25px; font-size: 16px;">
@@ -89,5 +86,19 @@
 
 </div>
 
+    </main>
+    <script>
+      const gameViewport = document.getElementById("game-viewport");
+
+      function fitGameToViewport() {
+        // Fit the widest energy bar and the tallest board with its labels.
+        const scale = Math.min(1, window.innerWidth / 1280, window.innerHeight / 980);
+        gameViewport.style.setProperty("--game-scale", scale);
+      }
+
+      fitGameToViewport();
+      window.addEventListener("resize", fitGameToViewport);
+    </script>
+    <script type="module" src="game-environment.js"></script>
   </body>
 </html>
