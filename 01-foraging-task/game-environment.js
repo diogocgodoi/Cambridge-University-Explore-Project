@@ -390,7 +390,7 @@ if (!window.gameInitialized) {
     async function createEnvironment(trialNumber, season, reward, rule) {
       // Load CSV and compute energy/reward indices
       const data = await loadCSV(
-        `img/Environments/${currentBackground}/${rule}.csv`
+        `01-images/01-environments/${currentBackground}/${rule}.csv`
       );
       energyIndex = data.flat().map(Number);
 
@@ -407,7 +407,7 @@ if (!window.gameInitialized) {
 
       // Load background image dynamically
       const img = new Image();
-      img.src = `img/Environments/${currentBackground}/${season}.png`;
+      img.src = `01-images/01-environments/${currentBackground}/${season}.png`;
 
       img.onload = () => {
         const imgWidth = img.width / 4;
@@ -438,14 +438,14 @@ if (!window.gameInitialized) {
         cells = Array.from(document.querySelectorAll(".cell"));
 
         // Set background
-        grid.style.backgroundImage = `url("img/Environments/${currentBackground}/${season}.png")`;
+        grid.style.backgroundImage = `url("01-images/01-environments/${currentBackground}/${season}.png")`;
         grid.style.backgroundSize = "cover";
         grid.style.backgroundPosition = "center";
         grid.style.backgroundRepeat = "no-repeat";
 
         // Add itemMapping
         loadCSV(
-          `img/Environments/${currentBackground}/environment_data.csv`
+          `01-images/01-environments/${currentBackground}/environment_data.csv`
         ).then((data) => {
           betaData = data.flat().map(Number);
 
@@ -583,7 +583,7 @@ if (!window.gameInitialized) {
     }
 
     function playRewardSound() {
-      const rewardSound = new Audio("sounds/bellring.wav");
+      const rewardSound = new Audio("02-sounds/bellring.wav");
       rewardSound.play();
     }
 
